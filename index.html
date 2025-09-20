@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- <div class="header" style="background: rgb(36, 35, 35); height:30px; display: flex; align-items: center; ">
+        <div class="container">
+            <div class="nav">
+                <ul class="nav__items" style="width: 100%; display: flex; justify-content: center; gap: 6rem; ">
+                    <li class="nav__item"> <a href="">О нас</a></li>
+                    <li class="nav__item"> <a href="">Компания</a></li>
+                    <li class="nav__item"><a href="">Контакты</a> </li>
+                    <li class="nav__item"><a href="">Соцсети</a> </li>
+                </ul>
+            </div>
+        </div>
+    </div> -->
+
+
+    <main>
+        <div class="cards-wrapper">
+        </div>
+        <!-- <div class="container">
+            <div class="section section-1">
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Molestias deleniti minima provident fugit ex
+                voluptatem, totam delectus, facere voluptatibus architecto quia praesentium sequi exercitationem error
+                fugiat sunt fuga? Voluptas, nesciunt!
+            </div>
+            <div class="section section-2">
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Molestias deleniti minima provident fugit ex
+                voluptatem, totam delectus, facere voluptatibus architecto quia praesentium sequi exercitationem error
+                fugiat sunt fuga? Voluptas, nesciunt!
+            </div>
+            <div class="section section-3">
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Molestias deleniti minima provident fugit ex
+                voluptatem, totam delectus, facere voluptatibus architecto quia praesentium sequi exercitationem error
+                fugiat sunt fuga? Voluptas, nesciunt!
+            </div>
+        </div> -->
+    </main>
+
+    <script src="script.js" type="module"></script>
+</body>
+
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    ul {
+        list-style: none;
+    }
+
+    a {
+        text-decoration: none;
+        color: antiquewhite;
+    }
+
+    a:hover {
+        color: brown;
+    }
+
+    .section {
+        margin: 0 auto;
+        font-size: 2rem;
+        max-width: 400px;
+    }
+
+    .header {
+        position: sticky;
+        top: 0;
+        transition: all ease-in 0.2s;
+        opacity: 1;
+    }
+
+    .hidden {
+        opacity: 0;
+    }
+
+    .cards-wrapper{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .card{
+        max-width: 20rem;
+        border: solid 1px rgb(38, 37, 37);
+        border-radius: 0.5rem;
+    }
+
+    .card-content{
+        width: 100%;
+        padding-inline: 0.5rem;
+        padding-top: 5px;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .card-title{
+        font-family: cursive;
+        font-size: 1.2rem;
+    }
+    .card-img img{
+        width: 100%;
+        border-radius:0.5rem ;
+    }
+</style>
+
+</html>
